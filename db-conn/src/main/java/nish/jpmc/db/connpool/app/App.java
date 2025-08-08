@@ -1,7 +1,7 @@
-package nish.jpmc.db.connpool.app;
+package com.kumar.mithlesh.own.db.connpool.app;
 
-import nish.jpmc.db.connpool.dao.ContactDaoImpl;
-import nish.jpmc.db.connpool.model.Contact;
+import com.kumar.mithlesh.own.db.connpool.dao.ContactDaoImpl;
+import com.kumar.mithlesh.own.db.connpool.model.Contact;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 

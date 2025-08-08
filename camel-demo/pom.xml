@@ -5,20 +5,24 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.4.3</version>
+	   <version>3.5.4</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.nish</groupId>
+	<groupId>com.kumar.mithlesh.own</groupId>
 	<artifactId>camel-demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>demo</name>
 	<description>Demo project for Apache Camel</description>
-	<properties>
-		<java.version>1.8</java.version>
-		<camel.version>3.8.0</camel.version>
-		<mysql.driver.version>8.0.28</mysql.driver.version>
-	</properties>
-	<dependencies>
+   <properties>
+	  <java.version>17</java.version>
+	  <camel.version>4.5.0</camel.version>
+	  <mysql.driver.version>8.0.28</mysql.driver.version>
+   </properties>
+   <dependencies>
+	  <dependency>
+		 <groupId>org.springframework.boot</groupId>
+		 <artifactId>spring-boot-starter-security</artifactId>
+	  </dependency>
 
 		<!-- to run the camel stand alone application continuously-->
 		<dependency>
@@ -26,32 +30,32 @@
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
 
-		<dependency>
-			<groupId>org.apache.camel.springboot</groupId>
-			<artifactId>camel-spring-boot-starter</artifactId>
-			<version>${camel.version}</version>
-		</dependency>
+	   <dependency>
+		   <groupId>org.apache.camel.springboot</groupId>
+		   <artifactId>camel-spring-boot-starter</artifactId>
+		   <version>${camel.version}</version>
+	   </dependency>
 
 		<!-- dependency for rest end point invocation-->
-		<dependency>
-			<groupId>org.apache.camel.springboot</groupId>
-			<artifactId>camel-http-starter</artifactId>
-			<version>${camel.version}</version>
-		</dependency>
+	   <dependency>
+		   <groupId>org.apache.camel.springboot</groupId>
+		   <artifactId>camel-http-starter</artifactId>
+		   <version>${camel.version}</version>
+	   </dependency>
 
 
-        <dependency>
-            <groupId>org.apache.camel</groupId>
-            <artifactId>camel-servlet</artifactId>
-            <version>${camel.version}</version>
-        </dependency>
+	   <dependency>
+		   <groupId>org.apache.camel</groupId>
+		   <artifactId>camel-servlet</artifactId>
+		   <version>${camel.version}</version>
+	   </dependency>
 
 
-		<dependency>
-			<groupId>org.apache.camel</groupId>
-			<artifactId>camel-freemarker</artifactId>
-			<version>${camel.version}</version>
-		</dependency>
+	   <dependency>
+		   <groupId>org.apache.camel</groupId>
+		   <artifactId>camel-freemarker</artifactId>
+		   <version>${camel.version}</version>
+	   </dependency>
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
@@ -70,11 +74,11 @@
 
 
 		<!-- dependency for mysql driver      -->
-		<dependency>
-			<groupId>mysql</groupId>
-			<artifactId>mysql-connector-java</artifactId>
-			<version>${mysql.driver.version}</version>
-		</dependency>
+	  <dependency>
+		  <groupId>mysql</groupId>
+		  <artifactId>mysql-connector-java</artifactId>
+		  <version>${mysql.driver.version}</version>
+	  </dependency>
 
 		<dependency>
 			<groupId>org.apache.camel</groupId>

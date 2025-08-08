@@ -5,16 +5,16 @@
 <hibernate-configuration>
 
     <session-factory>
-        <property name="hibernate.connection.driver_class">com.mysql.jdbc.Driver</property>
-        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/poc</property>
-        <property name="hibernate.connection.username">root</property>
-        <property name="hibernate.connection.password">root</property>
+        <property name="hibernate.connection.driver_class">org.h2.Driver</property>
+        <property name="hibernate.connection.url">jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE</property>
+        <property name="hibernate.connection.username">sa</property>
+        <property name="hibernate.connection.password"></property>
 
         <!-- JDBC connection pool (use the built in) -->
         <property name="hibernate.connection.pool_size">4</property>
 
         <!-- SQL dialect-->
-        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.H2Dialect</property>
 
         <!--Disabled the second-level cache -->
         <property name="hibernate.cache.provider_class"> org.hibernate.cache.internal.NoCachingRegionFactory</property>
@@ -28,17 +28,17 @@
 
         <!-- Name the annotated entity class -->
 
-        <mapping class="com.nish.kaushik.dto.UserDetails"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.UserDetails"/>
 <!--
-        <mapping class="com.nish.kaushik.dto.UserDetails"/>
-        <mapping class="com.nish.kaushik.dto.User"/>
-        <mapping class="com.nish.kaushik.dto.User2Add"/>
-        <mapping class="com.nish.kaushik.dto.UserListAdd"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.UserDetails"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.User"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.User2Add"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.UserListAdd"/>
 
 
-        <mapping class="com.nish.kaushik.dto.Owner"/>
-        <mapping class="com.nish.kaushik.dto.Vehicle"/>
-        <mapping class="com.nish.kaushik.dto.Owner1"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.Owner"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.Vehicle"/>
+        <mapping class="com.kumar.mithlesh.own.kaushik.dto.Owner1"/>
 -->
         <!-- List of XML mapping files -->
 <!--        <mapping resource = "Employee.hbm.xml"/>-->
